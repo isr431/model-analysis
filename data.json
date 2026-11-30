@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -108,8 +108,8 @@
     {
       "provider": "Z.ai",
       "model": "GLM 5.3 Flash",
-      "inputPrice": 0.15,
-      "outputPrice": 0.5,
+      "inputPrice": 0.0356,
+      "outputPrice": 0.0815,
       "cachePrice": 0.03,
       "cacheWritePrice": null,
       "livebench": 70.61,
