@@ -1,7 +1,7 @@
 // ===== FALLBACK DATA =====
 // Embedded snapshot for instant rendering. Overridden by data.json when available.
 const FALLBACK_DATA = {
-  lastUpdated: '2026-11-30',
+  lastUpdated: '2026-12-02',
   providers: {
     'DeepSeek':    { color: '#06b6d4' },
     'Z.ai':        { color: '#a855f7' },
@@ -17,13 +17,13 @@ const FALLBACK_DATA = {
     'Xiaomi':      { color: '#ff6900' },
   },
   models: [
-    { provider: 'OpenAI',      model: 'GPT-5.6 Sol',              inputPrice: 4.0,    outputPrice: 20.0,   cachePrice: 0.4,     cacheWritePrice: 5.0,      livebench: 76.26, aaScore: 47, open: false },
+    { provider: 'OpenAI',      model: 'GPT-5.6 Sol',              inputPrice: 5.0,    outputPrice: 30.0,   cachePrice: 0.5,     cacheWritePrice: 6.25,     livebench: 76.26, aaScore: 47, open: false },
     { provider: 'OpenAI',      model: 'GPT-5.6 Terra',            inputPrice: 2.0,    outputPrice: 12.0,   cachePrice: 0.2,     cacheWritePrice: 2.5,      livebench: 74.99, aaScore: 42, open: false },
     { provider: 'OpenAI',      model: 'GPT-5.6 Luna',             inputPrice: 0.2,    outputPrice: 1.2,    cachePrice: 0.02,    cacheWritePrice: 0.25,     livebench: 66.09, aaScore: 37, open: false },
     { provider: 'xAI',         model: 'Grok 4.6',                 inputPrice: 2.0,    outputPrice: 6.0,    cachePrice: 0.5,     cacheWritePrice: null,     livebench: 74.94, aaScore: 44, open: false },
     { provider: 'Anthropic',   model: 'Claude Sonnet 5',          inputPrice: 2.0,    outputPrice: 10.0,   cachePrice: 0.1,     cacheWritePrice: 2.5,      livebench: 72.99, aaScore: 38, open: false },
     { provider: 'Z.ai',        model: 'GLM 5.3',                  inputPrice: 0.0699, outputPrice: 1.4,    cachePrice: 0.0689,  cacheWritePrice: null,     livebench: 60.74, aaScore: 45, open: true },
-    { provider: 'Z.ai',        model: 'GLM 5.3 Flash',            inputPrice: 0.0356, outputPrice: 0.0815, cachePrice: 0.03,    cacheWritePrice: null,     livebench: 70.61, aaScore: 42, open: true },
+    { provider: 'Z.ai',        model: 'GLM 5.3 Flash',            inputPrice: 0.15,   outputPrice: 0.5,    cachePrice: 0.03,    cacheWritePrice: null,     livebench: 70.61, aaScore: 42, open: true },
     { provider: 'Google',      model: 'Gemini 3.1 Pro',           inputPrice: 2.0,    outputPrice: 12.0,   cachePrice: 0.2,     cacheWritePrice: 2.375,    livebench: 54.91, aaScore: 30, open: false },
     { provider: 'Alibaba',     model: 'Qwen 3.8 Max',             inputPrice: 2.0,    outputPrice: 6.0,    cachePrice: 0.25,    cacheWritePrice: null,     livebench: 64.24, aaScore: 45, open: true },
     { provider: 'Anthropic',   model: 'Claude Fable 5',           inputPrice: 10.0,   outputPrice: 50.0,   cachePrice: 1.0,     cacheWritePrice: 12.5,     livebench: 83.61, aaScore: 50, open: false },
@@ -39,14 +39,14 @@ const FALLBACK_DATA = {
     { provider: 'Meta',        model: 'Muse Spark 1.3',           inputPrice: 1.25,   outputPrice: 4.25,   cachePrice: 0.15,    cacheWritePrice: null,     livebench: 74.76, aaScore: 48, open: false },
     { provider: 'OpenAI',      model: 'GPT-6 Astra',              inputPrice: 10.0,   outputPrice: 50.0,   cachePrice: 1.0,     cacheWritePrice: 12.5,     livebench: 86.14, aaScore: 53, open: false },
     { provider: 'DeepSeek',    model: 'DeepSeek V4.1 Flash',      inputPrice: 0.051,  outputPrice: 0.567,  cachePrice: 0.018,   cacheWritePrice: null,     livebench: 78.04, aaScore: 39, open: true },
-    { provider: 'DeepSeek',    model: 'DeepSeek V4.1 Flash 1017', inputPrice: 0.3,    outputPrice: 1.2,    cachePrice: 0.006,   cacheWritePrice: null,     livebench: 79.2,  aaScore: 45, open: true },
+    { provider: 'DeepSeek',    model: 'DeepSeek V4.1 Flash 1017', inputPrice: 0.02,   outputPrice: 0.2,    cachePrice: 0.001,   cacheWritePrice: null,     livebench: 79.2,  aaScore: 45, open: true },
     { provider: 'xAI',         model: 'Grok 4.7',                 inputPrice: 2.0,    outputPrice: 6.0,    cachePrice: 0.5,     cacheWritePrice: null,     livebench: 74.09, aaScore: 46, open: false },
     { provider: 'Anthropic',   model: 'Claude Opus 5.5',          inputPrice: 4.0,    outputPrice: 20.0,   cachePrice: 0.2,     cacheWritePrice: 5.0,      livebench: 86.53, aaScore: 58, open: false },
     { provider: 'OpenAI',      model: 'GPT-6 Sol',                inputPrice: 2.0,    outputPrice: 10.0,   cachePrice: 0.2,     cacheWritePrice: 2.5,      livebench: 81.91, aaScore: 48, open: false },
     { provider: 'OpenAI',      model: 'GPT-6 Luna',               inputPrice: 0.1,    outputPrice: 0.5,    cachePrice: 0.01,    cacheWritePrice: 0.125,    livebench: 69.4,  aaScore: 38, open: false },
     { provider: 'Anthropic',   model: 'Claude Sonnet 5.5',        inputPrice: 2.0,    outputPrice: 10.0,   cachePrice: 0.1,     cacheWritePrice: 2.5,      livebench: 82.46, aaScore: 56, open: false },
     { provider: 'OpenAI',      model: 'GPT-6.1 Sol',              inputPrice: 2.0,    outputPrice: 10.0,   cachePrice: 0.1,     cacheWritePrice: 2.5,      livebench: 85.41, aaScore: 52, open: false },
-    { provider: 'Google',      model: 'Gemini 4 Argon',           inputPrice: 2.0,    outputPrice: 10.0,   cachePrice: 0.1,     cacheWritePrice: 2.1875,   livebench: 84.1,  aaScore: 53, open: false },
+    { provider: 'Google',      model: 'Gemini 4 Argon',           inputPrice: 4.0,    outputPrice: 20.0,   cachePrice: 0.2,     cacheWritePrice: 4.375,    livebench: 84.1,  aaScore: 53, open: false },
     { provider: 'Meta',        model: 'Muse Wonder 1.0',          inputPrice: 4.0,    outputPrice: 20.0,   cachePrice: 0.2,     cacheWritePrice: null,     livebench: 78.1,  aaScore: 52, open: false },
     { provider: 'Anthropic',   model: 'Claude Haiku 5.5',         inputPrice: 0.1,    outputPrice: 0.5,    cachePrice: 0.01,    cacheWritePrice: 0.125,    livebench: 75.64, aaScore: 43, open: false },
     { provider: 'Xiaomi',      model: 'MiMo V2.6 Pro',            inputPrice: 0.435,  outputPrice: 0.87,   cachePrice: 0.0036,  cacheWritePrice: null,     livebench: 74.87, aaScore: 46, open: true },
