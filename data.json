@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -154,7 +154,7 @@
       "provider": "Moonshot AI",
       "model": "Kimi K3",
       "inputPrice": 0.192,
-      "outputPrice": 16,
+      "outputPrice": 15.9,
       "cachePrice": 0.182,
       "cacheWritePrice": null,
       "livebench": 63.39,
