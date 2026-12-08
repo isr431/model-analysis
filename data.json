@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -42,10 +42,10 @@
     {
       "provider": "OpenAI",
       "model": "GPT-5.6 Sol",
-      "inputPrice": 5,
-      "outputPrice": 30,
-      "cachePrice": 0.5,
-      "cacheWritePrice": 6.25,
+      "inputPrice": 5.5,
+      "outputPrice": 33,
+      "cachePrice": 0.55,
+      "cacheWritePrice": 6.875,
       "livebench": 76.26,
       "aaScore": 47,
       "open": false
@@ -108,7 +108,7 @@
     {
       "provider": "Z.ai",
       "model": "GLM 5.3 Flash",
-      "inputPrice": 0.0356,
+      "inputPrice": 0.0399,
       "outputPrice": 0.0784,
       "cachePrice": 0.03,
       "cacheWritePrice": null,
@@ -209,10 +209,10 @@
     {
       "provider": "Alibaba",
       "model": "Qwen 3.8 Flash Next",
-      "inputPrice": 0.15,
-      "outputPrice": 0.47,
-      "cachePrice": 0.016,
-      "cacheWritePrice": null,
+      "inputPrice": 0.113,
+      "outputPrice": 0.382,
+      "cachePrice": 0.014,
+      "cacheWritePrice": 0.177,
       "livebench": 68.79,
       "aaScore": 40,
       "open": true,
@@ -276,7 +276,7 @@
     {
       "provider": "DeepSeek",
       "model": "DeepSeek V4.1 Flash",
-      "inputPrice": 0.0503,
+      "inputPrice": 0.05,
       "outputPrice": 0.48,
       "cachePrice": 0.018,
       "cacheWritePrice": null,
