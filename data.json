@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -108,9 +108,9 @@
     {
       "provider": "Z.ai",
       "model": "GLM 5.3 Flash",
-      "inputPrice": 0.0399,
-      "outputPrice": 0.0784,
-      "cachePrice": 0.03,
+      "inputPrice": 0.042,
+      "outputPrice": 0.184,
+      "cachePrice": 0.041,
       "cacheWritePrice": null,
       "livebench": 70.61,
       "aaScore": 42,
@@ -276,9 +276,9 @@
     {
       "provider": "DeepSeek",
       "model": "DeepSeek V4.1 Flash",
-      "inputPrice": 0.05,
+      "inputPrice": 0.12,
       "outputPrice": 0.48,
-      "cachePrice": 0.018,
+      "cachePrice": 0.0024,
       "cacheWritePrice": null,
       "livebench": 78.04,
       "aaScore": 39,
