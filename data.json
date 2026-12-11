@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -42,10 +42,10 @@
     {
       "provider": "OpenAI",
       "model": "GPT-5.6 Sol",
-      "inputPrice": 5.5,
-      "outputPrice": 33,
-      "cachePrice": 0.55,
-      "cacheWritePrice": 6.875,
+      "inputPrice": 5,
+      "outputPrice": 30,
+      "cachePrice": 0.5,
+      "cacheWritePrice": 6.25,
       "livebench": 76.26,
       "aaScore": 47,
       "open": false
@@ -276,9 +276,9 @@
     {
       "provider": "DeepSeek",
       "model": "DeepSeek V4.1 Flash",
-      "inputPrice": 0.12,
+      "inputPrice": 0.05,
       "outputPrice": 0.48,
-      "cachePrice": 0.0024,
+      "cachePrice": 0.018,
       "cacheWritePrice": null,
       "livebench": 78.04,
       "aaScore": 39,
