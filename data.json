@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-15",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -42,10 +42,10 @@
     {
       "provider": "OpenAI",
       "model": "GPT-5.6 Sol",
-      "inputPrice": 5.5,
-      "outputPrice": 33,
-      "cachePrice": 0.55,
-      "cacheWritePrice": 6.875,
+      "inputPrice": 5,
+      "outputPrice": 30,
+      "cachePrice": 0.5,
+      "cacheWritePrice": 6.25,
       "livebench": 76.26,
       "aaScore": 47,
       "open": false
@@ -108,9 +108,9 @@
     {
       "provider": "Z.ai",
       "model": "GLM 5.3 Flash",
-      "inputPrice": 0.074,
-      "outputPrice": 0.24,
-      "cachePrice": 0.02,
+      "inputPrice": 0.042,
+      "outputPrice": 0.184,
+      "cachePrice": 0.041,
       "cacheWritePrice": null,
       "livebench": 70.61,
       "aaScore": 42,
@@ -164,7 +164,7 @@
     {
       "provider": "Moonshot AI",
       "model": "Kimi K3.1 Pro",
-      "inputPrice": 0.253,
+      "inputPrice": 0.21,
       "outputPrice": 8.1,
       "cachePrice": 0.18,
       "cacheWritePrice": null,
@@ -276,9 +276,9 @@
     {
       "provider": "DeepSeek",
       "model": "DeepSeek V4.1 Flash",
-      "inputPrice": 0.14,
-      "outputPrice": 0.42,
-      "cachePrice": 0.0042,
+      "inputPrice": 0.05,
+      "outputPrice": 0.48,
+      "cachePrice": 0.018,
       "cacheWritePrice": null,
       "livebench": 78.04,
       "aaScore": 39,
@@ -287,9 +287,9 @@
     {
       "provider": "DeepSeek",
       "model": "DeepSeek V4.1 Flash 1017",
-      "inputPrice": 0.3,
-      "outputPrice": 1.2,
-      "cachePrice": 0.006,
+      "inputPrice": 0.036,
+      "outputPrice": 0.5,
+      "cachePrice": 0.01,
       "cacheWritePrice": null,
       "livebench": 79.2,
       "aaScore": 45,
