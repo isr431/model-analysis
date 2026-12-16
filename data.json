@@ -287,9 +287,9 @@
     {
       "provider": "DeepSeek",
       "model": "DeepSeek V4.1 Flash 1017",
-      "inputPrice": 0.036,
-      "outputPrice": 0.5,
-      "cachePrice": 0.01,
+      "inputPrice": 0.045,
+      "outputPrice": 0.25,
+      "cachePrice": 0.0025,
       "cacheWritePrice": null,
       "livebench": 79.2,
       "aaScore": 45,
