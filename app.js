@@ -1,7 +1,7 @@
 // ===== FALLBACK DATA =====
 // Embedded snapshot for instant rendering. Overridden by data.json when available.
 const FALLBACK_DATA = {
-  lastUpdated: '2026-12-15',
+  lastUpdated: '2026-12-16',
   providers: {
     'DeepSeek':    { color: '#06b6d4' },
     'Z.ai':        { color: '#a855f7' },
@@ -23,11 +23,11 @@ const FALLBACK_DATA = {
     { provider: 'xAI',         model: 'Grok 4.6',                 inputPrice: 2.0,    outputPrice: 6.0,    cachePrice: 0.5,     cacheWritePrice: null,     livebench: 74.94, aaScore: 44, open: false },
     { provider: 'Anthropic',   model: 'Claude Sonnet 5',          inputPrice: 2.0,    outputPrice: 10.0,   cachePrice: 0.1,     cacheWritePrice: 2.5,      livebench: 72.99, aaScore: 38, open: false },
     { provider: 'Z.ai',        model: 'GLM 5.3',                  inputPrice: 0.0697, outputPrice: 1.4,    cachePrice: 0.0689,  cacheWritePrice: null,     livebench: 60.74, aaScore: 45, open: true },
-    { provider: 'Z.ai',        model: 'GLM 5.3 Flash',            inputPrice: 0.042,  outputPrice: 0.184,  cachePrice: 0.041,   cacheWritePrice: null,     livebench: 70.61, aaScore: 42, open: true },
+    { provider: 'Z.ai',        model: 'GLM 5.3 Flash',            inputPrice: 0.074,  outputPrice: 0.24,   cachePrice: 0.02,    cacheWritePrice: null,     livebench: 70.61, aaScore: 42, open: true },
     { provider: 'Google',      model: 'Gemini 3.1 Pro',           inputPrice: 2.0,    outputPrice: 12.0,   cachePrice: 0.2,     cacheWritePrice: 2.375,    livebench: 54.91, aaScore: 30, open: false },
     { provider: 'Alibaba',     model: 'Qwen 3.8 Max',             inputPrice: 2.0,    outputPrice: 6.0,    cachePrice: 0.25,    cacheWritePrice: 2.5,      livebench: 64.24, aaScore: 45, open: true },
     { provider: 'Anthropic',   model: 'Claude Fable 5',           inputPrice: 10.0,   outputPrice: 50.0,   cachePrice: 1.0,     cacheWritePrice: 12.5,     livebench: 83.61, aaScore: 50, open: false },
-    { provider: 'Moonshot AI', model: 'Kimi K3',                  inputPrice: 1.5,    outputPrice: 7.5,    cachePrice: 0.15,    cacheWritePrice: null,     livebench: 63.39, aaScore: 44, open: true },
+    { provider: 'Moonshot AI', model: 'Kimi K3',                  inputPrice: 0.192,  outputPrice: 15.9,   cachePrice: 0.182,   cacheWritePrice: null,     livebench: 63.39, aaScore: 44, open: true },
     { provider: 'Moonshot AI', model: 'Kimi K3.1 Pro',            inputPrice: 0.21,   outputPrice: 8.1,    cachePrice: 0.18,    cacheWritePrice: null,     livebench: 76.74, aaScore: 55, open: false },
     { provider: 'Meta',        model: 'Muse Spark 1.2',           inputPrice: 1.25,   outputPrice: 4.25,   cachePrice: 0.15,    cacheWritePrice: null,     livebench: 62.4,  aaScore: 40, open: false },
     { provider: 'Google',      model: 'Gemini 3.7 Flash',         inputPrice: 0.75,   outputPrice: 3.75,   cachePrice: 0.075,   cacheWritePrice: 0.791667, livebench: 67.19, aaScore: 39, open: false },
