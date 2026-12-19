@@ -1,7 +1,7 @@
 // ===== FALLBACK DATA =====
 // Embedded snapshot for instant rendering. Overridden by data.json when available.
 const FALLBACK_DATA = {
-  lastUpdated: '2026-12-18',
+  lastUpdated: '2026-12-19',
   providers: {
     'DeepSeek':    { color: '#06b6d4' },
     'Z.ai':        { color: '#a855f7' },
@@ -46,7 +46,7 @@ const FALLBACK_DATA = {
     { provider: 'OpenAI',      model: 'GPT-6 Luna',               inputPrice: 0.1,    outputPrice: 0.5,    cachePrice: 0.01,    cacheWritePrice: 0.125,    livebench: 69.4,  aaScore: 38, open: false },
     { provider: 'Anthropic',   model: 'Claude Sonnet 5.5',        inputPrice: 2.0,    outputPrice: 10.0,   cachePrice: 0.1,     cacheWritePrice: 2.5,      livebench: 82.46, aaScore: 56, open: false },
     { provider: 'OpenAI',      model: 'GPT-6.1 Sol',              inputPrice: 2.0,    outputPrice: 10.0,   cachePrice: 0.1,     cacheWritePrice: 2.5,      livebench: 85.41, aaScore: 52, open: false },
-    { provider: 'Google',      model: 'Gemini 4 Argon',           inputPrice: 4.0,    outputPrice: 20.0,   cachePrice: 0.2,     cacheWritePrice: 4.375,    livebench: 84.1,  aaScore: 53, open: false },
+    { provider: 'Google',      model: 'Gemini 4 Argon',           inputPrice: 4.0,    outputPrice: 20.0,   cachePrice: 0.2,     cacheWritePrice: null,     livebench: 84.1,  aaScore: 53, open: false },
     { provider: 'Meta',        model: 'Muse Wonder 1.0',          inputPrice: 4.0,    outputPrice: 20.0,   cachePrice: 0.2,     cacheWritePrice: null,     livebench: 78.1,  aaScore: 52, open: false },
     { provider: 'Anthropic',   model: 'Claude Haiku 5.5',         inputPrice: 0.1,    outputPrice: 0.5,    cachePrice: 0.01,    cacheWritePrice: 0.125,    livebench: 75.64, aaScore: 43, open: false },
     { provider: 'Xiaomi',      model: 'MiMo V2.6 Pro',            inputPrice: 0.435,  outputPrice: 0.87,   cachePrice: 0.0036,  cacheWritePrice: null,     livebench: 74.87, aaScore: 46, open: true },

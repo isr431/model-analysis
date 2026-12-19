@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -371,7 +371,7 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "cachePrice": 0.2,
-      "cacheWritePrice": 4.375,
+      "cacheWritePrice": null,
       "livebench": 84.1,
       "aaScore": 53,
       "open": false,
