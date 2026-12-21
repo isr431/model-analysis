@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -97,9 +97,9 @@
     {
       "provider": "Z.ai",
       "model": "GLM 5.3",
-      "inputPrice": 0.0697,
-      "outputPrice": 1.4,
-      "cachePrice": 0.0689,
+      "inputPrice": 0.0774,
+      "outputPrice": 1.554,
+      "cachePrice": 0.0765,
       "cacheWritePrice": null,
       "livebench": 60.74,
       "aaScore": 45,
@@ -164,9 +164,9 @@
     {
       "provider": "Moonshot AI",
       "model": "Kimi K3.1 Pro",
-      "inputPrice": 0.207,
-      "outputPrice": 8.1,
-      "cachePrice": 0.155,
+      "inputPrice": 0.2298,
+      "outputPrice": 8.991,
+      "cachePrice": 0.17205,
       "cacheWritePrice": null,
       "livebench": 76.74,
       "aaScore": 55,
@@ -276,9 +276,9 @@
     {
       "provider": "DeepSeek",
       "model": "DeepSeek V4.1 Flash",
-      "inputPrice": 0.05,
-      "outputPrice": 0.48,
-      "cachePrice": 0.018,
+      "inputPrice": 0.13,
+      "outputPrice": 0.59,
+      "cachePrice": 0.002,
       "cacheWritePrice": null,
       "livebench": 78.04,
       "aaScore": 39,
