@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -223,7 +223,7 @@
       "model": "DeepSeek V4 Flash Vision",
       "inputPrice": 0.2156,
       "outputPrice": 0.6468,
-      "cachePrice": 0.00686,
+      "cachePrice": 0.0069,
       "cacheWritePrice": null,
       "livebench": 63.63,
       "aaScore": 35,
@@ -289,7 +289,7 @@
       "model": "DeepSeek V4.1 Flash 1017",
       "inputPrice": 0.098,
       "outputPrice": 0.294,
-      "cachePrice": 0.00294,
+      "cachePrice": 0.0029,
       "cacheWritePrice": null,
       "livebench": 79.2,
       "aaScore": 45,
