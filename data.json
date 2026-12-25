@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -97,9 +97,9 @@
     {
       "provider": "Z.ai",
       "model": "GLM 5.3",
-      "inputPrice": 0.0774,
-      "outputPrice": 1.554,
-      "cachePrice": 0.0765,
+      "inputPrice": 0.45,
+      "outputPrice": 2,
+      "cachePrice": 0,
       "cacheWritePrice": null,
       "livebench": 60.74,
       "aaScore": 45,
