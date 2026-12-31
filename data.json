@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -278,7 +278,7 @@
       "model": "DeepSeek V4.1 Flash",
       "inputPrice": 0.05,
       "outputPrice": 0.24,
-      "cachePrice": 0.018,
+      "cachePrice": 0.024,
       "cacheWritePrice": null,
       "livebench": 78.04,
       "aaScore": 39,
