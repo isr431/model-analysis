@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "providers": {
     "DeepSeek": {
       "color": "#06b6d4"
@@ -186,10 +186,10 @@
     {
       "provider": "Google",
       "model": "Gemini 3.7 Flash",
-      "inputPrice": 0.75,
-      "outputPrice": 3.75,
-      "cachePrice": 0.075,
-      "cacheWritePrice": 0.791667,
+      "inputPrice": 1.5,
+      "outputPrice": 7.5,
+      "cachePrice": 0.15,
+      "cacheWritePrice": 1.583333,
       "livebench": 67.19,
       "aaScore": 39,
       "open": false
@@ -243,10 +243,10 @@
     {
       "provider": "Google",
       "model": "Gemini 3.8 Flash",
-      "inputPrice": 0.825,
-      "outputPrice": 4.125,
-      "cachePrice": 0.0825,
-      "cacheWritePrice": 0.866667,
+      "inputPrice": 1.65,
+      "outputPrice": 8.25,
+      "cachePrice": 0.165,
+      "cacheWritePrice": 1.733333,
       "livebench": 67.34,
       "aaScore": 41,
       "open": false
@@ -276,9 +276,9 @@
     {
       "provider": "DeepSeek",
       "model": "DeepSeek V4.1 Flash",
-      "inputPrice": 0.05,
-      "outputPrice": 0.24,
-      "cachePrice": 0.024,
+      "inputPrice": 0.13,
+      "outputPrice": 0.59,
+      "cachePrice": 0.002,
       "cacheWritePrice": null,
       "livebench": 78.04,
       "aaScore": 39,
